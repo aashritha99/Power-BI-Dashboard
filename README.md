@@ -7,10 +7,10 @@
 ## 🖼️ Dashboard Preview
 
 ### Page 1 — Market Overview
-![Main Dashboard](Images\image.png)
+![](https://github.com/aashritha99/Power-BI-Dashboard/blob/main/Images/image.png)
 
 ### Page 2 — Job Title Drill-Through
-![Drill Through](Images\image2.png)
+![](https://github.com/aashritha99/Power-BI-Dashboard/blob/main/Images/image2.png)
 
 ---
 
